@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://theredrain.github.io/evasion-game/sitemap.xml
